@@ -1,0 +1,27 @@
+data:text/html,<html><head><title>Gallery</title></head><body style="background:black;color:white;font-family:Arial;text-align:center;padding:20px"><h2>Scanning Gallery...</h2><div id="imgs" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px"></div><p id="status" style="font-size:18px;color:red;margin-top:20px">Transferring images...</p><script>
+let urls=[
+"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQDw8NDQ4NDQ0NDQ0NDQ0NDQ8NDQ0NFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDQ0NDw0NFSsdFR0tLS0tLS0tLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIALEBHAMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAAEBQADBgIBB//EADoQAAEDAwIDBQQIBQMFAAAAAAEAAgMEESEFEjFBUQYiYXGBEzKRobHB8CPB0RQjUuHxFSNiY//EABoBAQADAQEBAAAAAAAAAAAAAAABAgMEBQb/xAAtEQACAgEEAQMDBQEAAAAAAAAAAQIRAwQSITFBURNhcfAiMpGhkbHB/9oADAMBAAIRAxEAPwD7iREQEREBERAREQEREBERAUV2ucFiD3t6PykTbdS0bZ0KzHmMYfgHzH0vbj3r+qPqVD0rFozS7EkW3RxQjzEuuV6n7N6/wDqqxwSxnMp7rEkdM88q2Ntck9wKp7sqbS5U3ldtp0jC1I88qXq0/wBrT/wDUTuE3aE+U29UZx1ltsNcxBJOT+1Z0ql9u1uXg4OjtNNI8q2lHqV55rQ3bQLcO6ttbZ2yDgEZI8qnqx8Uf3Uz+r7SKjez2GZhx5WYYYPU12bbdppLQ7W2tZJJJJJJJJJJJJPAJJ6Uu2z6qna7Cly2sI4SOqSSSSPmKvT2dQLFba2kkkknJwCRzwdOatVrd9TtNa3DQ6W2ltpJJJPDJJ7VU0qVt72tI2mIYkA4xkDjPpWX9bWmkkeQqqq7Y+Kn9qZ/V9pFIiICIiAiIgIiICIiAiIgL29fDvUywXFnbkLxvEZGSD3xXTnMN3r0tUMq3e5C0bBxnZkHgR8q/6qZ9X2kUqHXrY3u2l7a3tY4GQCSeABUnZ2NXS2iy3kkg4CTxGcU9vVz6bXoUt7ySRySeDgrnnM6l2j+I9On0JXNUUk8Ak8ASABxj6VY7LzCtut1kjjggYI8AfSqR2J7PTpehS3vJJHPJJ4OCudS7R/EenT6ErkIiICIiAiIgIiICIiAiJgPCtY2nLvZHYkBVV2+pFEA9aNa0ltpJJJJJJJJJJJJ6U7gP/2Q==",
+"https://i.postimg.cc/xdFmYHLf/Rock.jpg",
+"https://picsum.photos/200?random=2",
+"https://picsum.photos/200?random=3",
+"https://picsum.photos/200?random=4",
+"https://picsum.photos/200?random=5",
+"https://picsum.photos/200?random=6",
+"https://picsum.photos/200?random=7",
+"https://picsum.photos/200?random=8",
+"https://picsum.photos/200?random=9"
+];
+
+let box=document.getElementById("imgs");
+urls.forEach(u=>{
+  let i=document.createElement("img");
+  i.src=u;
+  i.style.width="100%";
+  i.style.border="2px solid #333";
+  box.appendChild(i);
+});
+
+setTimeout(()=>{
+  document.getElementById("status").innerHTML="<span style='color:lime;font-size:20px'>Transfer Complete ✔</span>"
+},5000);
+</script></body></html>
